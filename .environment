@@ -1,0 +1,3 @@
+APP_ENV=production
+APP_DEBUG=false
+APP_KEY=base64:JB9yzD3+WYxk7ehLu/KN+5R4u2FRQk1eYPysdIiqfPI=
